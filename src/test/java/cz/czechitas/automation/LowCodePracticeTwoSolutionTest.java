@@ -21,7 +21,7 @@ final class LowCodePracticeTwoSolutionTest extends TestRunner {
         browser.headerMenu.goToKindergartenAndSchoolSection();
         browser.orderSection.insertICO("22834958");
         browser.orderSection.selectSchoolInNatureOption();
-        browser.orderSection.insertChildrenCount(5);
+        browser.orderSection.insertChildrenCountNatureSchlool(5);
     }
 
     @Test
